@@ -1,0 +1,24 @@
+name: tax_jar
+description: "Quarterly tax set-aside jar for freelancers in India and the Philippines. Offline, on-device, no account."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Each of these does something the app cannot do itself; see the README.
+  shared_preferences: ^2.5.6 # keep the jar book on the phone
+  share_plus: ^13.3.1        # hand the calendar file / CSV to the user's own apps
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
